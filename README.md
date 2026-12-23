@@ -48,17 +48,29 @@ See [Releases](https://github.com/wledm11-ai/stream-box/releases) in this reposi
 
 ## 📸 Screenshots
 
-| Sports — matches, leagues and live scores | Settings — Playback |
+| Home — cinematic hero and Top 10 | Movies — categories and posters |
 |---|---|
-| ![Sports](screenshots/sports.svg) | ![Settings Playback](screenshots/settings-playback.svg) |
+| ![Home](screenshots/home.svg) | ![Movies](screenshots/movies.svg) |
 
-| Settings — Audio & subtitles | Settings — Subtitle style |
+| Series — categories and posters | Movie details — overview, ratings and actions |
 |---|---|
-| ![Audio and subtitles](screenshots/settings-audio-subtitles.svg) | ![Subtitle style](screenshots/settings-subtitle-style.svg) |
+| ![Series](screenshots/series.svg) | ![Movie details](screenshots/movie-detail.svg) |
 
-| Settings — Appearance | Settings — Screensaver |
+| Cast — actors from TMDB | Sports — matches, leagues and live scores |
 |---|---|
-| ![Appearance](screenshots/settings-appearance.svg) | ![Screensaver](screenshots/settings-screensaver.svg) |
+| ![Cast](screenshots/cast.svg) | ![Sports](screenshots/sports.svg) |
+
+| Settings — Playback | Settings — Audio & subtitles |
+|---|---|
+| ![Settings Playback](screenshots/settings-playback.svg) | ![Audio and subtitles](screenshots/settings-audio-subtitles.svg) |
+
+| Settings — Subtitle style | Settings — Appearance |
+|---|---|
+| ![Subtitle style](screenshots/settings-subtitle-style.svg) | ![Appearance](screenshots/settings-appearance.svg) |
+
+| Settings — Screensaver |  |
+|---|---|
+| ![Screensaver](screenshots/settings-screensaver.svg) |  |
 
 ---
 
