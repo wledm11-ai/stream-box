@@ -48,8 +48,17 @@ See [Releases](https://github.com/wledm11-ai/stream-box/releases) in this reposi
 
 ## 📸 Screenshots
 
-<!-- TODO: add screenshots of Home / Live / Movies / Sports here -->
-_Screenshots coming soon._
+| Sports — matches, leagues and live scores | Settings — Playback |
+|---|---|
+| ![Sports](screenshots/sports.svg) | ![Settings Playback](screenshots/settings-playback.svg) |
+
+| Settings — Audio & subtitles | Settings — Subtitle style |
+|---|---|
+| ![Audio and subtitles](screenshots/settings-audio-subtitles.svg) | ![Subtitle style](screenshots/settings-subtitle-style.svg) |
+
+| Settings — Appearance | Settings — Screensaver |
+|---|---|
+| ![Appearance](screenshots/settings-appearance.svg) | ![Screensaver](screenshots/settings-screensaver.svg) |
 
 ---
 
